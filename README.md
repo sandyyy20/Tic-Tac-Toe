@@ -38,5 +38,5 @@ This is a beginner-friendly web development mini-project that demonstrates **DOM
 
 👤 **Your Name**
 
-* GitHub: [@your-username](https://github.com/sandyyy20)
-* LinkedIn: [Your Profile](https://linkedin.com/in/sandeeptyagi20)
+* GitHub: (https://github.com/sandyyy20)
+* LinkedIn: (https://linkedin.com/in/sandeeptyagi20)
