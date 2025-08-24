@@ -14,17 +14,6 @@ This is a beginner-friendly web development mini-project that demonstrates **DOM
 
 ---
 
-## 📂 Project Structure
-
-```
-tic-tac-toe/
-│── index.html     # Game structure
-│── style.css      # Styling & layout
-│── type.js        # Game logic
-│── README.md      # Project documentation
-```
-
----
 
 ## 🎯 Gameplay Instructions
 
@@ -51,7 +40,3 @@ tic-tac-toe/
 
 * GitHub: [@your-username](https://github.com/sandyyy20)
 * LinkedIn: [Your Profile](https://linkedin.com/in/sandeeptyagi20)
-
----
-
-👉 Do you also want me to include a **GitHub Pages deployment guide** in the README so people can play your game online directly?
